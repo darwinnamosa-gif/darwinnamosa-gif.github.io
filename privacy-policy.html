@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subble — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 24px 20px 48px;
+         line-height: 1.6; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .updated { color: #666; margin-top: 0; }
+  ul { padding-left: 22px; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<h1>Subble — Privacy Policy</h1>
+<p class="updated">Last updated: 2 December 2026</p>
+
+<p>Subble ("the app") helps you track your subscriptions, trials and
+recurring bills in one place. This policy explains what data the app uses,
+where it goes, and what we never do with it.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>No account. Subble works without signing up or logging in.</li>
+  <li>No bank login, ever. The app never asks for bank credentials and never
+      connects to a bank.</li>
+  <li>No ads. The app contains no advertising.</li>
+  <li>No analytics or tracking. The app contains no analytics,
+      crash-reporting or advertising SDKs, and we do not build profiles of
+      our users.</li>
+  <li>Your subscriptions, bills, income and settings stay on your device.
+      There is no Subble server, and nothing is uploaded to us.</li>
+</ul>
+
+<h2>Gmail scan (optional, Pro)</h2>
+<p>The optional Gmail scan finds subscription receipts in your Gmail so you
+can add them without typing them by hand. It works like this:</p>
+<ul>
+  <li>It is off by default and only runs when you start it. You choose the
+      Google account on your device; the app asks Google for read-only Gmail
+      access (<code>gmail.readonly</code>) and nothing else — it can read
+      messages, never send, delete or change them.</li>
+  <li>The scan runs on your device. The app sends search requests to
+      Google's own Gmail API and reads the matching messages there; your
+      email content is never sent to us or to any other third party, because
+      there is no Subble server to send it to.</li>
+  <li>Nothing is added automatically: the scan shows a review list and you
+      confirm each subscription before it is saved.</li>
+  <li>Your sign-in token is stored encrypted on your device (Android
+      KeyStore, AES/GCM) and never in plain text. You can disconnect at any
+      time from the Scan screen, which also revokes the access at Google.</li>
+  <li>The scan never displays verification or security codes from your
+      emails, and security emails are excluded from the results.</li>
+</ul>
+<p>The scan is a paid (Pro) feature. The Gmail access itself is provided by
+Google under Google's own privacy policy.</p>
+
+<h2>Receipt text (optional, Pro)</h2>
+<p>You can paste the text of a receipt into the app and Subble reads the
+service, price and renewal date from it. The pasted text is processed on
+your device only and is not uploaded anywhere. There is no photo OCR in
+this version.</p>
+
+<h2>Data stored on your device</h2>
+<p>The following is stored only in the app's private storage on your device
+and is never uploaded to us:</p>
+<ul>
+  <li>Subscriptions you add (name, price, currency, billing cycle, renewal
+      dates, category, notes, status)</li>
+  <li>Bills, promo-end dates and negotiated discounts</li>
+  <li>Your monthly income (used only for the Safe to Spend card)</li>
+  <li>Price history, Health Scores, overlap and cost-per-use results</li>
+  <li>Cancelled-savings totals, notification settings and home currency</li>
+  <li>Exports you create (JSON/CSV/PDF) — saved only where you choose</li>
+</ul>
+<p>Uninstalling the app deletes this data. Android's standard app backup may
+include it in your own device backup, under your control. The app also
+offers an export/import backup (JSON) that you control yourself.</p>
+
+<h2>Purchases (Subble Pro)</h2>
+<p>Pro subscriptions and the lifetime purchase are handled by a payment
+processor, never by us directly. <strong>Purchases made in Google
+Play</strong> are handled entirely by Google Play Billing, under Google's
+own privacy policy. <strong>Purchases made outside Google Play</strong>
+(for example from our website) are processed by Paddle.com Market Ltd
+("Paddle"), which acts as the merchant of record for the sale and
+processes the payment under Paddle's own privacy policy. Either way, we
+never see your card details or your payment information. The app keeps
+only the purchase record on your device (encrypted), so it can remember
+that Pro is unlocked and restore it on a new device.</p>
+
+<h2>Sharing (your choice)</h2>
+<p>The monthly savings report is an image the app renders on your device
+from your own data. It is shared only if you tap "Share your month" and
+choose where to send it in the system share sheet. The app does not upload
+the image anywhere by itself.</p>
+
+<h2>What the app connects to</h2>
+<p>The app itself makes network requests only to Google services, and only
+when you use the feature:</p>
+<ul>
+  <li>Google's Gmail API — only during a Gmail scan you start.</li>
+  <li>Google Play services — for sign-in, Play Billing purchases, and the
+      in-app update check.</li>
+</ul>
+<p>Cancel-guide links open the provider's own website in your browser; those
+sites apply their own privacy policies.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Notifications</strong> — renewal, trial and promo-end alerts.</li>
+  <li><strong>Exact alarms &amp; boot completed</strong> — so alerts are
+      re-scheduled after a restart and arrive on time.</li>
+  <li><strong>Usage access (optional)</strong> — only if you grant it, to
+      count how often you open a subscribed app for the cost-per-use figure.
+      Without it, cost-per-use shows "usage unknown" and nothing is guessed.</li>
+  <li><strong>Internet</strong> — only for the Gmail scan and Play Billing
+      above. The app works fully offline otherwise.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Subble is a general-audience finance utility and is not directed at
+children. We do not knowingly collect personal information from anyone,
+children included — the app collects nothing at all (see above).</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address
+with an updated date. Material changes will also be noted in the app's store
+listing.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data:
+<a href="mailto:erramiabdelkrim07@gmail.com">erramiabdelkrim07@gmail.com</a></p>
+
+</body>
+</html>

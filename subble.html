@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subble — Subscription Manager</title>
+<meta name="description" content="Track every subscription, trial and renewal. No bank login, ever.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         background: #050208; color: #fff; line-height: 1.6; }
+  .strand { height: 3px; border: 0;
+            background: linear-gradient(90deg, #ff2d92, #ff7a18, #00e5ff, #3b82f6); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 28px 0 8px; display: flex; align-items: center; gap: 12px; }
+  .mark { width: 44px; height: 44px; border-radius: 12px;
+          background: linear-gradient(135deg, #ff2d92, #ff7a18 35%, #00e5ff 70%, #3b82f6);
+          display: flex; align-items: center; justify-content: center;
+          font-size: 26px; font-weight: 800; color: #050208; }
+  .brand { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+  .hero { text-align: center; padding: 72px 0 56px; }
+  .hero h1 { font-size: 52px; line-height: 1.08; font-weight: 800;
+             letter-spacing: -1.5px; }
+  .hero h1 span { background: linear-gradient(90deg, #ff2d92, #ff7a18, #00e5ff, #3b82f6);
+                  -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p { font-size: 19px; color: #b8b0cc; margin-top: 18px; }
+  .hero .note { display: inline-block; margin-top: 26px; padding: 10px 18px;
+                border: 1px solid rgba(255,255,255,0.16); border-radius: 999px;
+                background: rgba(255,255,255,0.05); color: #d9d2ea; font-size: 15px; }
+  section { padding: 48px 0; }
+  h2 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+  .sub { color: #b8b0cc; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #0d0618; border: 1px solid rgba(255,255,255,0.09);
+          border-radius: 18px; padding: 24px; }
+  .card h3 { font-size: 18px; margin-bottom: 6px; }
+  .card p { color: #b8b0cc; font-size: 15px; }
+  .price { font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+  .price small { font-size: 16px; font-weight: 600; color: #b8b0cc; }
+  .plan { display: flex; flex-direction: column; }
+  .plan ul { list-style: none; margin: 16px 0 0; }
+  .plan li { color: #cfc8e0; font-size: 15px; padding: 5px 0 5px 22px; position: relative; }
+  .plan li::before { content: "✓"; position: absolute; left: 0; color: #00e5ff; }
+  .plan .tag { align-self: flex-start; font-size: 12px; font-weight: 700;
+               letter-spacing: 0.06em; text-transform: uppercase; color: #050208;
+               background: linear-gradient(90deg, #ff2d92, #ff7a18, #00e5ff);
+               border-radius: 999px; padding: 3px 10px; margin-bottom: 12px; }
+  .plan.pro { border: 1px solid transparent;
+              background: linear-gradient(#0d0618, #0d0618) padding-box,
+                          linear-gradient(135deg, #ff2d92, #ff7a18, #00e5ff, #3b82f6) border-box; }
+  .fine { color: #8f87a3; font-size: 13px; margin-top: 20px; }
+  .contact { text-align: center; }
+  .contact a { color: #00e5ff; }
+  footer { border-top: 1px solid rgba(255,255,255,0.09); padding: 28px 0 40px;
+           color: #8f87a3; font-size: 14px; text-align: center; }
+  footer a { color: #cfc8e0; margin: 0 10px; }
+  @media (max-width: 600px) { .hero h1 { font-size: 36px; } }
+</style>
+</head>
+<body>
+<div class="strand"></div>
+<div class="wrap">
+
+<header>
+  <div class="mark">S</div>
+  <div class="brand">Subble</div>
+</header>
+
+<div class="hero">
+  <h1>Every subscription.<br><span>One place.</span></h1>
+  <p>Track every subscription, trial and renewal. No bank login, ever.</p>
+  <div class="note">Currently in testing on Google Play — public launch coming soon</div>
+</div>
+
+<section>
+  <h2>See what you pay</h2>
+  <p class="sub">Subble keeps every subscription in one place, so you always know what you pay for — and what you can stop paying for.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Monthly &amp; yearly totals</h3>
+      <p>Your total spend, spending by category, and what's due this week — in your own currency. 35 currencies supported, and amounts are never converted behind your back.</p>
+    </div>
+    <div class="card">
+      <h3>Never miss a renewal</h3>
+      <p>A 30-day timeline of renewals and trial endings. Trial alerts 2 days, 1 day and 3 hours before the first charge; renewal alerts 3 days and 1 day before.</p>
+    </div>
+    <div class="card">
+      <h3>Bills in one place too</h3>
+      <p>Recurring bills with promo-end alerts and free negotiation scripts — other apps charge a cut of your savings for this.</p>
+    </div>
+    <div class="card">
+      <h3>Catalogue of 156 services</h3>
+      <p>Add subscriptions by hand or pick from a catalogue of 156 popular services with their usual prices.</p>
+    </div>
+    <div class="card">
+      <h3>Cancel in minutes</h3>
+      <p>Step-by-step cancel guides for every service, with a direct link to the provider's cancel page, plus downgrade and pause suggestions before you cancel.</p>
+    </div>
+    <div class="card">
+      <h3>Your data stays yours</h3>
+      <p>Everything is stored on your device — subscriptions, bills, income and settings are never uploaded to a server. No account, no sign-up, no ads, no tracking.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Stop overpaying</h2>
+  <p class="sub">Pro tools that find the money you're wasting — computed from your own data, in the app.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Overlap detector</h3>
+      <p>Finds subscriptions that do the same job — for example two AI chats or two music apps — and shows what you'd save by cancelling one.</p>
+    </div>
+    <div class="card">
+      <h3>Health Score (0–100)</h3>
+      <p>A score for every subscription: Keep, Review, or Consider cancelling, based on price, frequency and overlap.</p>
+    </div>
+    <div class="card">
+      <h3>Cost per use</h3>
+      <p>Your price divided by how often you actually open the app — so you see what each subscription really costs you.</p>
+    </div>
+    <div class="card">
+      <h3>Price-increase detector</h3>
+      <p>Spots when a service quietly raises its price, with a per-service price history.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <p class="sub">Free forever. Upgrade to Pro when you want the smart tools. The price is always shown in full before you pay.</p>
+  <div class="grid">
+    <div class="card plan">
+      <h3>Free</h3>
+      <div class="price">$0<small> forever</small></div>
+      <ul>
+        <li>Unlimited manual subscriptions</li>
+        <li>Renewal &amp; trial alerts</li>
+        <li>Cancel guides</li>
+        <li>Health Score</li>
+        <li>Import</li>
+      </ul>
+    </div>
+    <div class="card plan pro">
+      <h3>Pro — Monthly</h3>
+      <div class="price">$3.99<small> / month</small></div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Gmail scan</li>
+        <li>Receipt text parsing</li>
+        <li>Overlap detector</li>
+        <li>Cost per use &amp; price history</li>
+        <li>Family split &amp; PDF/CSV export</li>
+      </ul>
+    </div>
+    <div class="card plan pro">
+      <span class="tag">Best value</span>
+      <h3>Pro — Yearly</h3>
+      <div class="price">$29.99<small> / year</small></div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Gmail scan</li>
+        <li>Receipt text parsing</li>
+        <li>Overlap detector</li>
+        <li>Cost per use &amp; price history</li>
+        <li>Family split &amp; PDF/CSV export</li>
+      </ul>
+    </div>
+    <div class="card plan pro">
+      <h3>Pro — Lifetime</h3>
+      <div class="price">$49.99<small> once</small></div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Gmail scan</li>
+        <li>Receipt text parsing</li>
+        <li>Overlap detector</li>
+        <li>Cost per use &amp; price history</li>
+        <li>Family split &amp; PDF/CSV export</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine">Prices are in US dollars. Purchases made in Google Play are billed by Google Play; purchases made outside Google Play are processed by Paddle (merchant of record). You can cancel a subscription at any time — see the <a href="subble-refund.html" style="color:#00e5ff">Refund Policy</a>. Receipt text parsing reads text you paste into the app; there is no photo OCR in this version.</p>
+</section>
+
+<section class="contact">
+  <h2>Contact</h2>
+  <p class="sub">Questions, support, or a refund request — write to us:</p>
+  <p><a href="mailto:erramiabdelkrim07@gmail.com">erramiabdelkrim07@gmail.com</a></p>
+</section>
+
+<footer>
+  <p>Subble — Subscription Manager · by Karovio, Morocco</p>
+  <p style="margin-top:10px">
+    <a href="subble-terms.html">Terms of Service</a>
+    <a href="subble-privacy.html">Privacy Policy</a>
+    <a href="subble-refund.html">Refund Policy</a>
+  </p>
+</footer>
+
+</div>
+</body>
+</html>
