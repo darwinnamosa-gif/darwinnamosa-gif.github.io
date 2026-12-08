@@ -64,11 +64,27 @@ can add them without typing them by hand. It works like this:</p>
 (see Pro below); there is no payment. The Gmail access itself is provided by
 Google under Google's own privacy policy.</p>
 
-<h2>Receipt text (optional, Pro)</h2>
-<p>You can paste the text of a receipt into the app and Subble reads the
-service, price and renewal date from it. The pasted text is processed on
-your device only and is not uploaded anywhere. There is no photo OCR in
-this version.</p>
+<h2>Receipt text and photo OCR (optional, Pro)</h2>
+<p>You can paste the text of a receipt into the app, or pick/take a photo
+of a receipt, and Subble reads the service, price and renewal date from
+it. Photo text recognition (OCR) runs entirely on your device with a
+bundled on-device engine — the photo is never uploaded anywhere, and no
+server is involved. The pasted text and the recognised text are likewise
+processed on your device only. Nothing is added without your review.</p>
+
+<h2>Calendar, cards and app lock (optional)</h2>
+<ul>
+  <li>Calendar export creates a file (ICS) that you share yourself.
+      Adding renewals directly to your calendar happens only when you tap
+      that button and grant the calendar permission; Subble never writes
+      to your calendar silently.</li>
+  <li>Payment cards: only the last 4 digits, expiry month/year and a label
+      you choose are stored, on your device only. The full card number
+      and CVV are never asked for and never stored.</li>
+  <li>The optional PIN/biometric app lock stores only a salted hash of
+      your PIN on your device. Biometric checks are performed by Android;
+      Subble never sees or stores biometric data.</li>
+</ul>
 
 <h2>Advertising</h2>
 <p>Subble shows ads served by Google AdMob. Ads stay visible while Pro
