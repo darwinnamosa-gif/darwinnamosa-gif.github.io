@@ -133,12 +133,18 @@ choose where to send it in the system share sheet. The app does not upload
 the image anywhere by itself.</p>
 
 <h2>What the app connects to</h2>
-<p>The app itself makes network requests only to Google services, and only
-when you use the feature:</p>
+<p>The app itself makes network requests only to the services below, and
+only when you use the feature (the price file is fetched in the
+background at most once a day):</p>
 <ul>
   <li>Google's Gmail API — only during a Gmail scan you start.</li>
   <li>Google Play services — for sign-in and the in-app update check.</li>
   <li>Google AdMob — to serve ads, whether or not Pro is active.</li>
+  <li>Our public price file on GitHub Pages — indicative catalogue seed
+      prices only, so they can stay up to date without an app update.
+      The request sends no personal data, no account and no subscription
+      information, and it never changes prices you entered yourself.
+      Offline, the app simply uses the prices bundled in the app.</li>
 </ul>
 <p>Cancel-guide links open the provider's own website in your browser; those
 sites apply their own privacy policies.</p>
@@ -151,7 +157,7 @@ sites apply their own privacy policies.</p>
   <li><strong>Usage access (optional)</strong> — only if you grant it, to
       count how often you open a subscribed app for the cost-per-use figure.
       Without it, cost-per-use shows "usage unknown" and nothing is guessed.</li>
-  <li><strong>Internet</strong> — for the Gmail scan and the ads above.
+  <li><strong>Internet</strong> — for the Gmail scan, the ads and the price file above.
       The app works fully offline otherwise.</li>
 </ul>
 
