@@ -1,0 +1,810 @@
+{
+  "version": 1,
+  "updated": "2026-12-18",
+  "currencyNote": "Indicative seed prices only; user prices are never overwritten.",
+  "prices": {
+    "netflix": {
+      "priceMinor": 1599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "disney-plus": {
+      "priceMinor": 1599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "prime-video": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "max": {
+      "priceMinor": 1699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "hulu": {
+      "priceMinor": 1799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-tv-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "paramount-plus": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "peacock": {
+      "priceMinor": 1399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "youtube-premium": {
+      "priceMinor": 1399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "crunchyroll": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "dazn": {
+      "priceMinor": 2999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "espn-plus": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "sling-tv": {
+      "priceMinor": 4000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "fubo": {
+      "priceMinor": 8499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "tubi": {
+      "priceMinor": 0,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "plex-pass": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "showtime": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "starz": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "britbox": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "acorn-tv": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "mubi": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "shudder": {
+      "priceMinor": 699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nba-league-pass": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nfl-plus": {
+      "priceMinor": 699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "mlb-tv": {
+      "priceMinor": 2999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "f1-tv-pro": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "youtube-tv": {
+      "priceMinor": 8299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "hulu-live-tv": {
+      "priceMinor": 8299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "discovery-plus": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "amc-plus": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "philo": {
+      "priceMinor": 2899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "hallmark-plus": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "shahid": {
+      "priceMinor": 1399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "bein-sports": {
+      "priceMinor": 599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "tod": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "osn-plus": {
+      "priceMinor": 1149,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "viaplay": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "kayo-sports": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "jiohotstar": {
+      "priceMinor": 169,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "sonyliv": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "now": {
+      "priceMinor": 1055,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "rakuten-viki": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "curiositystream": {
+      "priceMinor": 599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ufc-fight-pass": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "spotify": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "youtube-music": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-music": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "tidal": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "amazon-music-unlimited": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "soundcloud-go": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "deezer": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "pandora": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "iheart-radio": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "siriusxm": {
+      "priceMinor": 1399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "qobuz": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "napster": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "chatgpt-plus": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "gemini-advanced": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "claude-pro": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "copilot-pro": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "perplexity-pro": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "midjourney": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "grammarly-premium": {
+      "priceMinor": 1200,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "grok-supergrok": {
+      "priceMinor": 3000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "jasper-ai": {
+      "priceMinor": 4900,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "runway": {
+      "priceMinor": 1500,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "leonardo-ai": {
+      "priceMinor": 1200,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "elevenlabs": {
+      "priceMinor": 500,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "google-one": {
+      "priceMinor": 199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "icloud-plus": {
+      "priceMinor": 299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "dropbox-plus": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "microsoft-365-personal": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "onedrive": {
+      "priceMinor": 199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "box-personal": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "pcloud-premium": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "mega-pro-lite": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "proton-drive-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "backblaze": {
+      "priceMinor": 900,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "xbox-game-pass-ultimate": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "playstation-plus-premium": {
+      "priceMinor": 1799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nintendo-switch-online": {
+      "priceMinor": 399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "discord-nitro": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-arcade": {
+      "priceMinor": 699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "google-play-pass": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ea-play": {
+      "priceMinor": 599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "geforce-now": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "roblox-premium": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ubisoft-plus": {
+      "priceMinor": 1799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "humble-choice": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nintendo-switch-online-expansion": {
+      "priceMinor": 4999,
+      "currency": "USD",
+      "cycle": "YEARLY"
+    },
+    "minecraft-realms-plus": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "strava": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "peloton-app": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "headspace": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "calm": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "myfitnesspal": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "fitbit-premium": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nike-training-club": {
+      "priceMinor": 0,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-fitness-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "whoop": {
+      "priceMinor": 2400,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "garmin-connect-plus": {
+      "priceMinor": 699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "sweat": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "betterme": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nyt": {
+      "priceMinor": 600,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "wsj": {
+      "priceMinor": 2499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "the-athletic": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "medium": {
+      "priceMinor": 500,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "bloomberg": {
+      "priceMinor": 3499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "financial-times": {
+      "priceMinor": 6900,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "washington-post": {
+      "priceMinor": 1200,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "the-economist": {
+      "priceMinor": 2499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "the-guardian": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-news-plus": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "adobe-creative-cloud": {
+      "priceMinor": 5999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "canva-pro": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "notion-plus": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "1password": {
+      "priceMinor": 299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "nordvpn": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "expressvpn": {
+      "priceMinor": 1295,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "zoom-pro": {
+      "priceMinor": 1599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "slack-pro": {
+      "priceMinor": 875,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "todoist-pro": {
+      "priceMinor": 400,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "evernote-personal": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "figma-professional": {
+      "priceMinor": 1500,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "dashlane-premium": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "surfshark": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "proton-vpn-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "duolingo-super": {
+      "priceMinor": 1299,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "linkedin-premium": {
+      "priceMinor": 2999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "lastpass-premium": {
+      "priceMinor": 300,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "bitwarden-premium": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "YEARLY"
+    },
+    "monday-work-management": {
+      "priceMinor": 1200,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "asana-starter": {
+      "priceMinor": 1099,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "amazon-prime": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "walmart-plus": {
+      "priceMinor": 1295,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "instacart-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "doordash-dashpass": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "uber-one": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "costco": {
+      "priceMinor": 6500,
+      "currency": "USD",
+      "cycle": "YEARLY"
+    },
+    "kindle-unlimited": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "target-circle-360": {
+      "priceMinor": 9900,
+      "currency": "USD",
+      "cycle": "YEARLY"
+    },
+    "shipt": {
+      "priceMinor": 9900,
+      "currency": "USD",
+      "cycle": "YEARLY"
+    },
+    "grubhub-plus": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "audible": {
+      "priceMinor": 1495,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "x-premium": {
+      "priceMinor": 800,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "tinder-gold": {
+      "priceMinor": 2499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "bumble-premium": {
+      "priceMinor": 2999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ancestry": {
+      "priceMinor": 2499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "hinge-plus": {
+      "priceMinor": 3499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "skillshare": {
+      "priceMinor": 3200,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "masterclass": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "coursera-plus": {
+      "priceMinor": 5900,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "babbel": {
+      "priceMinor": 1395,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "rosetta-stone": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "storytel": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    }
+  },
+  "cheaperTiers": {
+    "netflix": [],
+    "spotify": [],
+    "youtube-premium": [],
+    "apple-music": [],
+    "disney-plus": [],
+    "hulu": [],
+    "max": [],
+    "paramount-plus": [],
+    "peacock": [],
+    "crunchyroll": [],
+    "amazon-music-unlimited": [],
+    "tidal": [],
+    "deezer": [],
+    "google-one": [],
+    "icloud-plus": [],
+    "microsoft-365-personal": [],
+    "adobe-creative-cloud": [],
+    "chatgpt-plus": [],
+    "notion-plus": [],
+    "dropbox-plus": [],
+    "duolingo-super": [],
+    "headspace": [],
+    "calm": [],
+    "xbox-game-pass-ultimate": [],
+    "playstation-plus-premium": [],
+    "nintendo-switch-online": []
+  }
+}
