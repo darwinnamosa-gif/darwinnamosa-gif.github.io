@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-18",
   "currencyNote": "Indicative seed prices only; user prices are never overwritten.",
   "prices": {
@@ -775,6 +775,231 @@
     },
     "storytel": {
       "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "canal-plus": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "sky-showtime": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "globoplay": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "vix-premium": {
+      "priceMinor": 699,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "zee5": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "iqiyi": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "viu": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "starzplay": {
+      "priceMinor": 799,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "jawwy-tv": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "watch-it": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "anghami-plus": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "boomplay": {
+      "priceMinor": 399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "jiosaavn-pro": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "kkbox": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "poe": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "suno": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "pika": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "luma-dream-machine": {
+      "priceMinor": 2999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ideogram": {
+      "priceMinor": 2000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "capcut": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "descript": {
+      "priceMinor": 2400,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "heygen": {
+      "priceMinor": 2900,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "apple-one": {
+      "priceMinor": 1999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "microsoft-365-family": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "google-workspace": {
+      "priceMinor": 840,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "trello-premium": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "clickup": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "airtable": {
+      "priceMinor": 2400,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "miro": {
+      "priceMinor": 1000,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "deepl-pro": {
+      "priceMinor": 899,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "ticktick-premium": {
+      "priceMinor": 399,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "mullvad-vpn": {
+      "priceMinor": 599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "norton-360": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "malwarebytes": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "fitbod": {
+      "priceMinor": 1599,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "freeletics": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "hevy-pro": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "reuters": {
+      "priceMinor": 100,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "the-new-yorker": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "wired": {
+      "priceMinor": 999,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "pc-game-pass": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "playstation-plus-extra": {
+      "priceMinor": 1499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "twitch-turbo": {
+      "priceMinor": 1199,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "telegram-premium": {
+      "priceMinor": 499,
+      "currency": "USD",
+      "cycle": "MONTHLY"
+    },
+    "snapchat-plus": {
+      "priceMinor": 399,
       "currency": "USD",
       "cycle": "MONTHLY"
     }
