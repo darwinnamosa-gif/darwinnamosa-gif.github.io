@@ -1,0 +1,5 @@
+{"version":1,"updated":"2026-12-25","presets":[
+{"name":"Remote Claw","game":"PUBG","fingers":3,"gyro":true,"style":"BALANCED","values":[122,56,41,33,27,19,13,112,53,39,31,25,18,12,305,285,245,205,165,115,82,112],"updated":"2026-12-25","proOnly":false},
+{"name":"Delta Remote","game":"DELTA","fingers":3,"gyro":true,"style":"BALANCED","values":[90,84,76,68,56,88,100],"updated":"2026-12-25","proOnly":false},
+{"name":"Fortnite Remote","game":"FORTNITE","fingers":3,"gyro":true,"style":"BALANCED","values":[86,78,70,62,52,84,98],"updated":"2026-12-25","proOnly":false}
+],"gameUpdates":{"PUBG":"2026-12-25","FF":"2026-12-20","CODM":"2026-12-21","BLOOD":"2026-12-19","DELTA":"2026-12-25","FARLIGHT":"2026-12-18","ARENA":"2026-12-21","NEWSTATE":"2026-12-17","APEX":"2026-12-16","FORTNITE":"2026-12-25"}}
